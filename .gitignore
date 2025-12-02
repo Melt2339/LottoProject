@@ -1,0 +1,33 @@
+# Visual Studio 캐시/설정
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 빌드 결과물
+Debug/
+Release/
+x64/
+x86/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# PCH, 캐시, DB
+*.pch
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog
+*.db
+
+# 기타 임시파일
+*.tmp
+*.cache
+*.exe
+*.dll
+*.lib
+*.exp
